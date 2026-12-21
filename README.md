@@ -25,10 +25,10 @@ Internet Archive Search
 > To easily find more movies and shows, search the Internet Archive for e.g.:
 >
 > ```
-> title:("movie or show name goes here") AND mediatype:(movies)
+> title:("movie or show name goes here") AND mediatype:(movies) AND item_size:[300e6 TO null]
 > ```
 > 
-> Then sort the results by "All-time views".
+> Then sort the results by "All-time views". (`300e6` = 300 * 10^6 = 300 MB)
 
 > [!NOTE]
 > Often, the IA's derive process created a separate `.mp4` file, sometimes `.ia.mp4`. In many cases it makes
